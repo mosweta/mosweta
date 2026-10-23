@@ -2,7 +2,7 @@
   <img src="./mosweta-profile-banner.svg" alt="Deo's Software Engineering Profile Banner" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Deo 👋</h1>
+<h1 align="center">Hi, I'm Deogracious 👋</h1>
 
 <h3 align="center">Software Engineer | Full-Stack Developer | Kenya 🇰🇪</h3>
 
@@ -21,7 +21,7 @@
 - 🔭 Building and improving full-stack applications and backend APIs.
 - 🌱 Currently strengthening my skills in **TypeScript, JavaScript, and backend development**.
 - 🛠️ Interested in RESTful APIs, authentication, database design, testing, and maintainable software.
-- 📫 Reach me at **deo@gmail.com**.
+- 📫 Reach me at **deograciousmoriasi10@gmail.com**.
 
 ### 🤝 Connect With Me
 
