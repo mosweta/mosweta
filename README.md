@@ -1,41 +1,135 @@
+ <p align="center">
+  <img src="./mosweta-profile-banner.svg" alt="Deo's Software Engineering Profile Banner" width="100%">
+</p>
+
+<h1 align="center">Hi, I'm Deo 👋</h1>
+
+<h3 align="center">Software Engineer | Full-Stack Developer | Kenya 🇰🇪</h3>
+
 <p align="center">
-  <img src="./mosweta-profile-banner.svg" alt="Profile Banner" width="100%">
+  I build practical web applications, backend services, and RESTful APIs.
+  I'm continuously improving my software engineering skills and exploring
+  backend architecture, database design, and cloud technologies.
 </p>
 
-<h1 align="center">Hi, I'm Deogracious</h1>
-<h3 align="center">A passionate software engineer from Kenya</h3>
+---
 
--  I’m currently learning **next.js, flask, typescript**
+### 👨‍💻 About Me
 
--  Ask me about **react html css javascript python**
+- 🎓 Informatics and Computer Science graduate from Strathmore University.
+- 💻 Software engineering training completed at Moringa School.
+- 🔭 Building and improving full-stack applications and backend APIs.
+- 🌱 Currently strengthening my skills in **TypeScript, JavaScript, and backend development**.
+- 🛠️ Interested in RESTful APIs, authentication, database design, testing, and maintainable software.
+- 📫 Reach me at **deo@gmail.com**.
 
--  How to reach me **deograciousmoriasi10@gmail.com**
+### 🤝 Connect With Me
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/deogracious-moriasi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deogracious-moriasi" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/deogracious-moriasi" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40">
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### 🧰 Languages and Tools
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mosweta&show_icons=true&locale=en&layout=compact" alt="mosweta-school" /></p>
+**Languages**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mosweta&show_icons=true&locale=en" alt="mosweta-school" /></p>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40">
+</p>
 
+**Frontend**
 
-###  Featured Projects
-*Recruiters: Check out these pinned repositories for full code architecture!*
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40">
+</p>
 
-####  Full-Stack & Enterprise Solutions
-*   **Bizika LMS**: A modular web-based learning management platform designed to support course delivery, learner engagement, and performance analytics. *(React, Firebase, Tailwind)*
-*   **Drug-dispensing-tool**: A role-based prescription routing and inventory management system designed to eliminate medical handwriting errors and automate stock auditing. *(PHP)*
-*   **Deliveroo**: A comprehensive courier management platform for creating, managing, and tracking parcel delivery orders. *(JavaScript)*
+**Backend and Databases**
 
-####  AI & Data Science
-*   **Hypertension-Prediction**: My final year academic project. Uses a Random Forest model with OpenAI ChatGPT-4 integration to provide personalized health recommendations. *(JavaScript)*
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40">
+</p>
 
-####  Backend & APIs
-*   **Workout-API**: A RESTful API built with Flask that allows users to manage workouts, exercises, and routines. *(Python)*
-*   **Cargiza**: A Python-based CLI application for managing car rentals, vehicle inventory, and customer bookings. *(Python)*
+**Tools and Platforms**
 
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="40" height="40">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40">
+</p>
+
+---
+
+### Featured Projects
+
+#### Full-Stack Applications
+
+**[Bizika LMS](https://github.com/Mosweta/Bizika)**
+
+A web-based learning management system designed to help lecturers manage courses and deliver learning materials to students.
+
+- **Tech stack:** React, Vite, Firebase, Tailwind CSS, Cloudflare Workers.
+- **Focus:** Course management, authentication, learning content, and application integration.
+
+**Deliveroo — Courier Management System**
+
+A team project for managing parcel delivery orders and supporting courier workflows.
+
+- **Tech stack:** React, Tailwind CSS, Flask, SQLAlchemy, PostgreSQL.
+- **Focus:** API integration, database-backed functionality, and collaborative development.
+
+#### Backend Development and APIs
+
+**Workout API**
+
+A RESTful API for managing workouts, exercises, and routines.
+
+- **Tech stack:** Python, Flask, SQLAlchemy, Marshmallow, Alembic.
+- **Focus:** API design, data validation, database operations, and automated testing.
+
+**Cargiza — Car Rental CLI**
+
+A Python command-line application for managing car rentals, vehicle inventory, and customer bookings.
+
+- **Tech stack:** Python.
+- **Focus:** Business logic, data management, and command-line workflows.
+
+#### Applied Software Project
+
+**Hypertension Risk Prediction System**
+
+A final-year project combining a prediction service with a backend for managing application data and providing doctor-reviewed recommendations.
+
+- **Tech stack:** Python, Flask, Node.js, Express.js, MySQL, Random Forest, OpenAI API.
+- **Focus:** API integration, data management, and healthcare software workflows.
+
+---
+
+### GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=mosweta&show_icons=true&hide_border=true" alt="GitHub statistics">
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mosweta&layout=compact&hide_border=true" alt="Most used programming languages">
+</p>
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving one project at a time.</i>
+</p>
