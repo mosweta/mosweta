@@ -18,7 +18,7 @@
 
 - 🎓 Informatics and Computer Science graduate from Strathmore University.
 - 💻 Software engineering training completed at Moringa School.
-- 🔭 Building and improving full-stack applications and backend APIs.
+- 🔭 Building and improving full-stack applications and backend APIs using react and javascript for frontend and node, express, python, flask and sql for backend.
 - 🌱 Currently strengthening my skills in **JavaScript, and backend development and learning typescript**.
 - 🛠️ Interested in RESTful APIs, authentication, database design, testing, and maintainable software.
 - 📫 Reach me at **deograciousmoriasi10@gmail.com**.
