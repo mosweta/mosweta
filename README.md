@@ -19,7 +19,8 @@
 - 🎓 Informatics and Computer Science graduate from Strathmore University.
 - 💻 Software engineering training completed at Moringa School.
 - 🔭 Building and improving full-stack applications and backend APIs.
-- 🌱 Currently strengthening my skills in **TypeScript, JavaScript, and backend development**.
+- 🌱 Currently strengthening my skills in **JavaScript, and backend development**.
+- 🌱 Currently learning typescript.
 - 🛠️ Interested in RESTful APIs, authentication, database design, testing, and maintainable software.
 - 📫 Reach me at **deograciousmoriasi10@gmail.com**.
 
