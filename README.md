@@ -54,7 +54,14 @@
 **Backend and Databases**
 
 <p>
-  <img src="https://jsdelivr.net" alt="Flask" width="40" height="40" />
+  <img 
+  src="https://jsdelivr.net" 
+  alt="Flask" 
+  width="40" 
+  height="40" 
+  style="background-color: #ffffff; padding: 6px; border-radius: 8px;" 
+/>
+
 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40" color="white">
