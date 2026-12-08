@@ -124,7 +124,7 @@ A final-year project combining a prediction service with a backend for managing 
 [![Mosweta's GitHub stats](https://github-stats-extended.vercel.app/api?username=mosweta)](https://github.com/stats-organization/github-stats-extended)
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mosweta&layout=compact&hide_border=true" alt="Most used programming languages">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mosweta&layout=compact&hide_border=true" alt="Most used programming languages">
 </p>
 
 ---
